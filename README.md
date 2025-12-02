@@ -7,6 +7,7 @@ A React Native messaging demo app with clean UI for connecting with people in yo
 - Welcome/Login Screen - Simple name and status based login system
 - Main Tabs - Contains 3 Screeen - Home Screen, Nearby Users Screen, Settings Screen
 - Home Screen - Contains Recent Chats List along with Name,last message and unread badge
+- Chat Screen - Dummy chat with different colours for sender and receiver messages, timestamps alongs with messages. Dummy send functionality for sending new messages.
 - Nearby Users Screen - Display Nearby Active Users with their Name, status, distance and a connect button
 - Settings Screen - Contain name and status. Have edit profile option and Logout functionality
 - AsyncStorage - Data saved locally in AsyncStorage (name + status) during login
